@@ -16,6 +16,6 @@ To play this in the browser click this link "https://sushan6.itch.io/gamr"
 ## Inspiration
 it is inspired from the chrome dino game.
 
-# License
+## License
 This project is licensed under the Mit License - see the LICENSE.md file for details
 
