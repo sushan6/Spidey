@@ -2,7 +2,7 @@
 A simple game inspired by chrome dino game
 
 ## Description
-it's game where you jump over enemies and try to survive as long as possible. This is an infinite game so there is no ending
+it's game where you jump over enemies like sandman, venom and dr.octopus and try to survive as long as possible. This game is infinite so there is no ending.
 
 ## How to play
 To play this in the browser click this link "https://sushan6.itch.io/gamr"
